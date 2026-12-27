@@ -1,0 +1,5 @@
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+  .flash.on, .chip[data-state="wait"] .dot, .shutter.busy span { animation: none; }
+  .shutter span { transition: none; }
+}
