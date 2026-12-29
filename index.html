@@ -14,8 +14,8 @@
 <link rel="manifest" href="./manifest.webmanifest" data-pwa>
 <link rel="icon" type="image/png" href="./icons/favicon.png" data-pwa>
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" data-pwa>
-  <script type="module" crossorigin src="./assets/index-C2lyOaFw.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/style-MmPU8ePQ.css">
+  <script type="module" crossorigin src="./assets/index-CZsHK7Fl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-Bx0m5mSR.css">
 </head>
 <body>
 <div class="app" id="app">
@@ -47,6 +47,11 @@
       </div>
       </div>
       <button class="icon-btn flip" id="flipBtn" type="button" aria-label="Ganti kamera depan/belakang" hidden><svg class="i" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 3v5h5M4 13a8 8 0 0 0 14.3 4.9L20 16M20 21v-5h-5"/></svg></button>
+      <button class="icon-btn ori" id="oriBtn" type="button" data-mode="auto" aria-label="Bentuk foto: otomatis, landscape, atau potret" hidden>
+        <svg class="i m-auto" viewBox="0 0 24 24"><rect x="8" y="6" width="8" height="12" rx="1.8"/><path d="M4.5 9.5A8.5 8.5 0 0 1 9 3.6M9 3.6l-3-.2M9 3.6L8.6 6.4" transform="translate(-1.2 -.6)"/><path d="M19.5 14.5a8.5 8.5 0 0 1-4.5 5.9M15 20.4l3 .2M15 20.4l.4-2.8" transform="translate(1.2 .6)"/></svg>
+        <svg class="i m-landscape" viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="11" rx="2.2"/><path d="M17.8 12h.01"/></svg>
+        <svg class="i m-portrait" viewBox="0 0 24 24"><rect x="6.5" y="3" width="11" height="18" rx="2.2"/><path d="M12 17.8h.01"/></svg>
+      </button>
       <div class="busy" id="busy" hidden><span>Memproses foto…</span></div>
       <div class="flash" id="flash"></div>
     </div>
